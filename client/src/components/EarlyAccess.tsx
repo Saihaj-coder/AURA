@@ -47,8 +47,8 @@ export function EarlyAccess() {
                 Be Part of the Solution
               </h2>
               <p className="text-base md:text-lg leading-relaxed text-muted-foreground mb-8 max-w-2xl mx-auto" data-testid="text-cta-description">
-                Join our early access program and help us build a safer internet where truth prevails.
-                Get exclusive beta access, priority support, and be among the first to protect yourself and others.
+                AURA is coming soon. Join our waitlist to be among the first to use it. Help us build something that matters. 
+                Help us create tools that protect real people from real harm. Be part of making the internet more honest.
               </p>
 
               <form onSubmit={handleSubmit} className="max-w-md mx-auto mb-6" data-testid="form-early-access">
@@ -99,7 +99,7 @@ export function EarlyAccess() {
                 You're on the list!
               </h3>
               <p className="text-base md:text-lg text-muted-foreground max-w-md mx-auto" data-testid="text-success-message">
-                Thank you for joining us in the fight against deepfakes. We'll be in touch soon with your early access details.
+                You're on the list. We'll let you know the moment AURA is ready. Thank you for believing in what we're building.
               </p>
             </div>
           )}

@@ -42,8 +42,7 @@ export function Hero() {
             className="text-base md:text-lg lg:text-xl leading-relaxed text-muted-foreground max-w-2xl mx-auto"
             data-testid="text-hero-subtitle"
           >
-            AURA empowers anyone to verify video authenticity and stand up for the truth.
-            Make checking if a video is real as easy as sharing it.
+            Fake videos spread fast, but AURA is faster. Verify any video in seconds and reveal the truth.
           </p>
 
           <div className="flex items-center justify-center pt-4">
@@ -60,8 +59,8 @@ export function Hero() {
 
           <div className="pt-8 flex items-center justify-center gap-2 text-sm text-muted-foreground">
             <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            <span data-testid="text-mission-statement">
-              Closing the gap between those who can afford to prove the truth, and those who cannot
+            <span data-testid="text-mission-statement" className="font-medium">
+              Trust what you see. Protect who you are.
             </span>
           </div>
         </div>

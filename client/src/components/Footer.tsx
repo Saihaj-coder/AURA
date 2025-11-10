@@ -16,7 +16,7 @@ export function Footer() {
       { label: "API Documentation", href: "#" },
     ],
     company: [
-      { label: "About Us", href: "#founders" },
+      { label: "About Us", href: "#" },
       { label: "Careers", href: "#" },
       { label: "Press Kit", href: "#" },
     ],

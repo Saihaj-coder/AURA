@@ -7,25 +7,25 @@ export function HowItWorks() {
       number: "01",
       icon: Upload,
       title: "Upload Suspicious Video",
-      description: "Drag and drop or paste a link to any video you want to verify. We support all major formats.",
+      description: "Drop your video file directly into AURA or paste a link. We work with all the major video formats so compatibility isn't a concern.",
     },
     {
       number: "02",
       icon: ScanSearch,
       title: "AI Analyzes Thousands of Markers",
-      description: "Our advanced algorithms scan facial movements, lighting inconsistencies, audio patterns, and digital artifacts.",
+      description: "Our system examines every frame looking for signs of manipulation. We check how faces move, how light behaves, how sounds sync. We find the clues that reveal fakes.",
     },
     {
       number: "03",
       icon: FileCheck,
       title: "Receive Detailed Report",
-      description: "Get a comprehensive authenticity score with visual evidence, technical analysis, and clear explanations.",
+      description: "You get a complete breakdown of our findings. See exactly what we analyzed. Understand why we reached our conclusion. Have confidence in the results.",
     },
     {
       number: "04",
       icon: Share2,
       title: "Share Verified Results",
-      description: "Download proof, share verification links, or report deepfakes to protect yourself and others.",
+      description: "Download your verification report. Share it with anyone who needs to see it. Use it to clear your name. Use it to protect others from the same fake.",
     },
   ];
 
@@ -37,8 +37,8 @@ export function HowItWorks() {
             How AURA Works
           </h2>
           <p className="text-base md:text-lg leading-relaxed text-muted-foreground" data-testid="text-how-description">
-            Our streamlined verification process takes just minutes, giving you peace of mind and
-            the evidence you need to stand up for the truth.
+            Using AURA is straightforward. Four simple steps from upload to proof. 
+            Here's exactly what happens when you verify a video with us.
           </p>
         </div>
 

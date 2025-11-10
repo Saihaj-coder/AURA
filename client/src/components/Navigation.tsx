@@ -57,13 +57,6 @@ export function Navigation() {
             >
               Solution
             </button>
-            <button
-              onClick={() => scrollToSection("founders")}
-              className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors"
-              data-testid="link-founders"
-            >
-              Founders
-            </button>
           </div>
 
           <Button

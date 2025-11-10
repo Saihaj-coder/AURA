@@ -37,10 +37,7 @@ export function Problem() {
             The Deepfake Crisis is Real
           </h2>
           <p className="text-base md:text-lg leading-relaxed text-muted-foreground" data-testid="text-problem-description">
-            Every day, fake videos surface online causing real harm. They ruin reputations, fuel harassment,
-            and put innocent people in situations they never made. As these videos get harder to spot,
-            the question becomes: what happens to someone who doesn't have the money or connections
-            to set the record straight?
+          One fake video can destroy your life. You wake up and suddenly the internet believes something you never did. No PR team. No lawyers. No access to expensive experts. Just confusion and chaos. It’s happening to real people every day, not just public figures. AURA gives everyone the power to prove what’s real.
           </p>
         </div>
 
@@ -76,8 +73,10 @@ export function Problem() {
 
         <Card className="p-8 md:p-12 bg-card border-l-4 border-l-primary" data-testid="card-quote">
           <blockquote className="text-xl md:text-2xl font-medium leading-relaxed text-center">
-            "Right now, there isn't a simple way for most people to prove a video is fake,
-            and that gap can ruin lives—especially for those who are already most vulnerable."
+            "When you can't prove something is fake, the fake becomes real. This leaves people exposed to real harm. 
+            Their reputations get destroyed. Their mental health suffers. Their careers end. And the worse part? 
+            The technology keeps getting better. Fakes are getting harder to spot. But verification is still too expensive 
+            and too slow for the people who need it most."
           </blockquote>
         </Card>
       </div>

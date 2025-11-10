@@ -30,8 +30,8 @@ export function Founders() {
             The Team Behind AURA
           </h2>
           <p className="text-base md:text-lg leading-relaxed text-muted-foreground" data-testid="text-founders-description">
-            We're building AURA because we believe everyone deserves the right to defend their truth,
-            regardless of their resources or connections.
+            We're building AURA to close the gap between those who can afford to prove the truth and those who cannot.
+            Our mission is to make video verification accessible to everyone, regardless of their resources or connections.
           </p>
         </div>
 
