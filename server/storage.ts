@@ -1,37 +1,43 @@
-import { type User, type InsertUser } from "@shared/schema";
+import { type EarlyAccessSignup, type InsertEarlyAccessSignup } from "@shared/schema";
 import { randomUUID } from "crypto";
 
-// modify the interface with any CRUD methods
-// you might need
-
 export interface IStorage {
-  getUser(id: string): Promise<User | undefined>;
-  getUserByUsername(username: string): Promise<User | undefined>;
-  createUser(user: InsertUser): Promise<User>;
+  createEarlyAccessSignup(signup: InsertEarlyAccessSignup): Promise<EarlyAccessSignup>;
+  getEarlyAccessSignupByEmail(email: string): Promise<EarlyAccessSignup | undefined>;
+  getAllEarlyAccessSignups(): Promise<EarlyAccessSignup[]>;
 }
 
 export class MemStorage implements IStorage {
-  private users: Map<string, User>;
+  private earlyAccessSignups: Map<string, EarlyAccessSignup>;
 
   constructor() {
-    this.users = new Map();
+    this.earlyAccessSignups = new Map();
   }
 
-  async getUser(id: string): Promise<User | undefined> {
-    return this.users.get(id);
+  async createEarlyAccessSignup(insertSignup: InsertEarlyAccessSignup): Promise<EarlyAccessSignup> {
+    const existing = await this.getEarlyAccessSignupByEmail(insertSignup.email);
+    if (existing) {
+      throw new Error("Email already registered");
+    }
+
+    const id = randomUUID();
+    const signup: EarlyAccessSignup = {
+      ...insertSignup,
+      id,
+      createdAt: new Date(),
+    };
+    this.earlyAccessSignups.set(id, signup);
+    return signup;
   }
 
-  async getUserByUsername(username: string): Promise<User | undefined> {
-    return Array.from(this.users.values()).find(
-      (user) => user.username === username,
+  async getEarlyAccessSignupByEmail(email: string): Promise<EarlyAccessSignup | undefined> {
+    return Array.from(this.earlyAccessSignups.values()).find(
+      (signup) => signup.email.toLowerCase() === email.toLowerCase(),
     );
   }
 
-  async createUser(insertUser: InsertUser): Promise<User> {
-    const id = randomUUID();
-    const user: User = { ...insertUser, id };
-    this.users.set(id, user);
-    return user;
+  async getAllEarlyAccessSignups(): Promise<EarlyAccessSignup[]> {
+    return Array.from(this.earlyAccessSignups.values());
   }
 }
 
