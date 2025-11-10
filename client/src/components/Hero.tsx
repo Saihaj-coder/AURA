@@ -30,14 +30,6 @@ export function Hero() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-8 py-24 md:py-32">
         <div className="max-w-4xl mx-auto text-center space-y-8">
-          <Badge
-            variant="secondary"
-            className="backdrop-blur-lg bg-background/40 border-border/50 text-sm font-medium px-4 py-1.5"
-            data-testid="badge-yc"
-          >
-            Applying to Y Combinator
-          </Badge>
-
           <h1
             className="font-display font-bold text-5xl md:text-6xl lg:text-7xl leading-tight tracking-tight"
             data-testid="text-hero-headline"

@@ -136,12 +136,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-muted-foreground" data-testid="text-copyright">
+        <div className="pt-8 border-t border-border">
+          <p className="text-sm text-muted-foreground text-center" data-testid="text-copyright">
             © {currentYear} AURA. All rights reserved.
-          </p>
-          <p className="text-sm text-muted-foreground" data-testid="text-yc-batch">
-            Applying to Y Combinator
           </p>
         </div>
       </div>
