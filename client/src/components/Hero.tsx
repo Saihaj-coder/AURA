@@ -62,9 +62,10 @@ export function Hero() {
               variant="outline"
               className="backdrop-blur-lg bg-background/40 border-border/50 min-w-[200px]"
               data-testid="button-watch-demo"
+              disabled
             >
               <Play className="w-4 h-4 mr-2" />
-              Watch Demo
+              Demo coming soon...
             </Button>
           </div>
 

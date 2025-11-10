@@ -18,7 +18,7 @@ export default function Home() {
         <Solution />
         <HowItWorks />
         <Impact />
-        <Founders />
+        {/* <Founders /> */}
         <EarlyAccess />
       </main>
       <Footer />
