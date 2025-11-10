@@ -1,5 +1,5 @@
 import { Shield } from "lucide-react";
-import { SiLinkedin, SiTwitter, SiGithub } from "react-icons/si";
+import { SiLinkedin, SiX, SiGithub } from "react-icons/si";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -29,7 +29,7 @@ export function Footer() {
 
   const socialLinks = [
     { icon: SiLinkedin, href: "#", label: "LinkedIn" },
-    { icon: SiTwitter, href: "#", label: "Twitter" },
+    { icon: SiX, href: "#", label: "X (Twitter)" },
     { icon: SiGithub, href: "#", label: "GitHub" },
   ];
 

@@ -1,16 +1,40 @@
 import { useState } from "react";
+import { useMutation } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card } from "@/components/ui/card";
-import { CheckCircle2, ArrowRight, Lock } from "lucide-react";
+import { useToast } from "@/hooks/use-toast";
+import { CheckCircle2, ArrowRight, Lock, Loader2, AlertCircle } from "lucide-react";
+import { apiRequest } from "@/lib/queryClient";
 
 export function EarlyAccess() {
   const [email, setEmail] = useState("");
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const { toast } = useToast();
+
+  const mutation = useMutation({
+    mutationFn: async (email: string) => {
+      const response = await apiRequest("POST", "/api/early-access", { email });
+      return response;
+    },
+    onSuccess: () => {
+      setIsSubmitted(true);
+      setEmail("");
+    },
+    onError: (error: any) => {
+      const message = error?.message || "Something went wrong. Please try again.";
+      toast({
+        title: "Error",
+        description: message,
+        variant: "destructive",
+      });
+    },
+  });
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitted(true);
+    if (!email) return;
+    mutation.mutate(email);
   };
 
   return (
@@ -35,17 +59,28 @@ export function EarlyAccess() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
+                    disabled={mutation.isPending}
                     className="flex-1 h-12 text-base"
                     data-testid="input-email"
                   />
                   <Button
                     type="submit"
                     size="lg"
+                    disabled={mutation.isPending || !email}
                     className="h-12 px-8 group"
                     data-testid="button-join-waitlist"
                   >
-                    Join Waitlist
-                    <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                    {mutation.isPending ? (
+                      <>
+                        <Loader2 className="w-4 h-4 mr-2 animate-spin" />
+                        Joining...
+                      </>
+                    ) : (
+                      <>
+                        Join Waitlist
+                        <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                      </>
+                    )}
                   </Button>
                 </div>
               </form>
