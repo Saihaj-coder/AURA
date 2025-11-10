@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import heroImage from "@assets/generated_images/Concerned_woman_viewing_phone_94371846.png";
 
 export function Hero() {
@@ -47,7 +46,7 @@ export function Hero() {
             Make checking if a video is real as easy as sharing it.
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+          <div className="flex items-center justify-center pt-4">
             <Button
               size="lg"
               onClick={scrollToEarlyAccess}
@@ -56,16 +55,6 @@ export function Hero() {
             >
               Request Early Access
               <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="backdrop-blur-lg bg-background/40 border-border/50 min-w-[200px]"
-              data-testid="button-watch-demo"
-              disabled
-            >
-              <Play className="w-4 h-4 mr-2" />
-              Demo coming soon...
             </Button>
           </div>
 
